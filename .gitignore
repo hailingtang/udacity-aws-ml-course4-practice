@@ -11,3 +11,6 @@
 # Optionally keep .gitignore and README
 !.gitignore
 !README.md
+# Exclude Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
