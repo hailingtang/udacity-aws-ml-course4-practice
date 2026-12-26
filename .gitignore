@@ -1,0 +1,13 @@
+# Ignore everything by default
+*
+
+# Keep Python files and notebooks
+!*.py
+!*.ipynb
+
+# Keep directories so git can recurse into them
+!*/
+
+# Optionally keep .gitignore and README
+!.gitignore
+!README.md
